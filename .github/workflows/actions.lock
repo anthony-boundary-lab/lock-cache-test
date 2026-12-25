@@ -13,6 +13,8 @@ workflows:
     '.github/workflows/caller.yml': []
     '.github/workflows/ci.yml':
         - 'actions/checkout@v4.4.0'
+    '.github/workflows/env-caller.yml': []
+    '.github/workflows/env-reusable.yml': []
     '.github/workflows/reusable.yml':
         - 'actions/checkout@v4.4.0'
     '.github/workflows/tagtest.yml':
